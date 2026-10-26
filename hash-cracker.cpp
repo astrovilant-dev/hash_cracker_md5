@@ -1,3 +1,4 @@
+
 #include <iostream>
 #include <ostream>
 
@@ -44,11 +45,259 @@ int main() {
     else if (hash_cracker == "670b14728ad9902aecba32e22fa4f6bd"){
         std::cout << "000000" << std::endl;
     }
-   
-   
-   
-   
-   
-   
-    return 0; 
+    else if (hash_cracker == "f25a2fc72690b780b2a14e140ef6a9e0"){
+        std::cout << "iloveyou";
+    }
+    else if (hash_cracker == "81dc9bdb52d04dc20036dbd8313ed055"){
+
+        std::cout << "1234";
+
+    }
+    else if (hash_cracker == "97db1846570837fce6ff62a408f1c26a")  {
+        std::cout << " 1q2w3e4r5t";
+    }
+    else if (hash_cracker == "6eea9b7ef19179a06954edd0f6c05ceb") {
+        std::cout << "qwertyuiop";
+    }
+    else if (hash_cracker == "202cb962ac59075b964b07152d234b70"){
+        std::cout << " 123";
+    }
+    else if (hash_cracker == "d0763edaa9d9bd2a9516280e9044d885"){
+        std::cout << "monkey" ;
+    }
+    else if (hash_cracker == "8621ffdbc5698829397d97767ac13db3" ){
+        std::cout << "dragon";
+    }
+    else if (hash_cracker == "9cbf8a4dcb8e30682b927f352d6559a0"){
+        std::cout << "123456a";
+    }
+    else if (hash_cracker == "c33367701511b4f6020ec61ded352059"){
+        std::cout << "654321";
+    }
+    else if (hash_cracker == "c8837b23ff8aaa8a2dde915473ce0991"){
+        std::cout << "123321";
+    }
+    else if (hash_cracker == "f379eaf3c831b04de153469d1bec345e"){
+        std::cout << "666666";
+    }
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "") 
+    else if (hash_cracker == "") 
+    else if (hash_cracker == "") 
+    else if (hash_cracker == "")
+    else if (hash_cracker == "")
+    else if (hash_cracker == "") 
+    else if (hash_cracker == "")
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    return 0;  
+
 }
